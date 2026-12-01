@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Trợ lý học tập thông minh dành cho sinh viên đại học — hỗ trợ giải thích kiến thức, giải bài tập, lập trình, tóm tắt tài liệu, tạo câu hỏi ôn tập và học ngoại ngữ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
